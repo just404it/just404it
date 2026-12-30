@@ -1,9 +1,11 @@
 # James Earl Cox III
 
-I’m a game designer, writer and co-founder of [Seemingly Pointless](https://www.seempoint.com/). I made [100 games in five years](https://just404it.github.io/just404it-site/archive/), from a two-key music game to a treasure hunt.
+I’m a game designer, writer and co-founder of [Seemingly Pointless](https://www.seempoint.com/).
 
-- **[Artificial Adventure](https://www.just404it.com/credits/#artificial-adventure)** — I directed an AI-assisted story for Slamdance DIG 2025. People in the room and on Twitch voted on what happened next.
-- **[eCheese Zone](https://just404it.github.io/just404it-site/games/echeese-zone/)** — I co-created an escape room that locks you out for skipping the instructions. Finalist for the IGF Nuovo Award.
-- **[Temporality](https://just404it.itch.io/temporality)** — Two keys let you move forward and backward through a soldier’s life. The music keeps going either way.
+I made [100 games in five years](https://just404it.github.io/just404it-site/archive/). For [game #80](https://just404it.github.io/just404it-site/games/ten-games-you-can-play-with-business-cards/), we wrote a zine with ten games you can play with business cards. I counted it as one.
+
+* I led the team behind [Artificial Adventure](https://www.just404it.com/credits/#artificial-adventure), a game in the 2025 Slamdance DIG lineup. You get a vote on what happens next in the story. So does everybody in Twitch chat.
+* We put a one-hour punishment timer in [eCheese Zone](https://just404it.github.io/just404it-site/games/echeese-zone/), our escape room. We wanted you to have time to think about what you did. It was a finalist for the IGF Nuovo Award.
+* I made [Temporality](https://just404it.itch.io/temporality) in four days. It’s a music video(game) about a kid running through the rain and that same kid, a little older, running through the First World War.
 
 [Portfolio](https://just404it.github.io/just404it-site/) · [Games](https://just404it.itch.io/) · [Research](https://www.just404it.com/research/) · [Film](https://www.just404it.com/films/) · [Writing](https://www.just404it.com/writing/)
